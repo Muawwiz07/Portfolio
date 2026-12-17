@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohammed Muawwiz Gani G — Embedded &amp; Automotive Electronics</title>
+<meta name="description" content="Portfolio of Mohammed Muawwiz Gani G, a final-year ECE student building embedded systems, automotive electronics and IoT projects such as the ForgeWatch ESP32 monitor.">
+<meta name="theme-color" content="#060608">
+<link rel="canonical" href="https://muawwizghani.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ec4a27'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EMG%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/portrait-black.webp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muawwiz Gani — Embedded &amp; Automotive Electronics">
+<meta property="og:description" content="Final-year ECE student building ESP32, IoT and automotive electronics projects. See my work and get in touch.">
+<meta property="og:url" content="https://muawwizghani.netlify.app/">
+<meta property="og:image" content="https://muawwizghani.netlify.app/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://muawwizghani.netlify.app/og-image.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060608;--ink:#f3f0ec;--mute:#aaa59e;--acc:#ec4a27;--line:#ffffff24;--g:#ffffff12;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--black:url("assets/portrait-black.webp");--formal:url("assets/portrait-formal.webp");--white:url("assets/portrait-white.webp")}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Outfit,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+section{position:relative;overflow:hidden;min-height:100svh;padding:clamp(92px,12vh,120px) clamp(20px,5vw,64px) clamp(48px,8vh,80px)}
+.ph{position:absolute;pointer-events:none;background:no-repeat bottom center/contain}
+.pad{padding-left:clamp(20px,5vw,64px);padding-right:clamp(20px,5vw,64px)}
+/* nav */
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px clamp(20px,5vw,64px);transition:background .3s,backdrop-filter .3s}
+nav.s{background:#060608cc;backdrop-filter:blur(10px)}
+.logo{font-weight:500;font-size:17px;text-decoration:none}.logo span{color:var(--acc)}
+nav ul{display:flex;gap:clamp(18px,3vw,40px);align-items:center;list-style:none;margin:0 0 0 auto;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute);padding:8px 0;display:inline-block}
+nav ul a:hover,nav ul a.on{color:var(--ink);font-weight:500}
+.cta{background:linear-gradient(#f1552f,#cf3a1b);color:#fff!important;padding:9px 20px!important;border-radius:8px;font-weight:500;box-shadow:0 4px 18px #ec4a2740}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--g);border-radius:10px;color:var(--ink);cursor:pointer;place-items:center}
+.burger i{display:block;width:18px;height:2px;background:currentColor;box-shadow:0 6px 0 currentColor,0 -6px 0 currentColor}
+/* hero */
+#home{background:radial-gradient(80% 70% at 88% 8%,#601008 0%,#2b0907 42%,transparent 75%),var(--bg);display:flex;align-items:flex-end}
+#home .ph{background-image:var(--black);left:50%;transform:translateX(-42%);bottom:0;height:94svh;width:min(66vw,900px);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.hero-ui{position:relative;z-index:2;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:28px;padding-bottom:clamp(8px,6vh,60px)}
+.welcome{font-size:clamp(22px,2.6vw,34px);color:#cfcac3;margin-bottom:6px}
+#home h1{font-weight:700;font-size:clamp(46px,8.4vw,116px);line-height:1;letter-spacing:-.01em;color:#d4492a}
+.hr{text-align:right;border-right:1px solid #ffffff38;padding-right:20px;display:flex;flex-direction:column;align-items:flex-end;gap:22px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:5px 16px;font-size:14px;background:#00000040}
+.pill i{width:8px;height:8px;border-radius:50%;background:#35d36b;box-shadow:0 0 8px #35d36b}
+.hr p{font-size:clamp(18px,2vw,24px);line-height:1.4;color:#d7d2cb}
+/* about */
+.grid{background:linear-gradient(#ffffff0c 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,#ffffff0c 1px,transparent 1px) 0 0/72px 72px,linear-gradient(#08080b 30%,#3a120b 100%)}
+#about{display:flex;flex-direction:column}
+#about .ph{background-image:var(--white);right:3vw;bottom:0;width:min(40vw,520px);height:78%}
+.txt{position:relative;z-index:2;max-width:560px}
+.txt h2{font-weight:500;font-size:clamp(28px,3.6vw,46px);line-height:1.15;margin-bottom:14px}
+.txt p{font-size:clamp(15px,1.4vw,17px);color:#c3beb7}.txt b{color:#fff;font-weight:600}
+.loc{display:inline-flex;gap:14px;align-items:center;margin-top:26px;background:#ffffff14;border:1px solid var(--line);border-radius:99px;padding:10px 28px 10px 16px;font-size:14px;line-height:1.3;backdrop-filter:blur(6px)}
+.loc b{display:block;font-size:15px}
+.wave{position:relative;z-index:3;margin:auto -64px 0;height:clamp(300px,32vw,360px);min-width:0}
+.wave svg{position:absolute;inset:0;width:100%;height:100%}
+.wave path{fill:none;stroke:#fffc;stroke-width:1.6;stroke-dasharray:5 6;vector-effect:non-scaling-stroke}
+.hang{position:absolute;width:0;transform-origin:50% 0;transform:rotate(var(--t))}
+.hang::before{content:"";position:absolute;left:-6px;top:-4px;width:12px;height:16px;border:2px solid #e8e4de;border-radius:50%}
+.tag{position:absolute;left:-25px;top:12px;width:50px;height:92px;border-radius:8px;background:linear-gradient(#f4582f,#d93a18);writing-mode:vertical-rl;transform:rotate(180deg);display:grid;place-items:center;font:700 17px/1 Outfit,system-ui,sans-serif;letter-spacing:.04em;box-shadow:0 8px 20px #0006}
+.cap{position:absolute;left:-60px;top:112px;width:120px;text-align:center;font-size:12.5px;line-height:1.3;color:#f1ede7;background:#000a;border-radius:8px;padding:3px 6px;transform:rotate(calc(-1*var(--t)))}
+/* experience */
+#experience{background:radial-gradient(60% 55% at 78% 45%,#7a1a0c88,transparent 70%),#050507;display:flex;flex-direction:column}
+#experience .ph{background-image:var(--formal);left:0;bottom:0;width:min(42vw,540px);height:86%}
+.sec-t{text-align:center;font-weight:500;font-size:clamp(28px,3.4vw,42px);position:relative;z-index:2;margin-bottom:12px}
+.sec-s{text-align:center;color:var(--mute);max-width:52ch;margin:0 auto 28px;position:relative;z-index:2;font-size:15.5px}
+.cards{position:relative;z-index:2;width:min(46vw,580px);margin-left:auto;margin-right:2vw;display:grid;gap:clamp(14px,3vh,28px);margin-top:auto;margin-bottom:auto}
+.sv{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;background:#ffffff14;border:1px solid #ffffff26;border-radius:14px;backdrop-filter:blur(10px);box-shadow:0 10px 30px #0005}
+.sv:nth-child(1){transform:rotate(-3deg) translateX(30px)}.sv:nth-child(2){transform:rotate(2deg) translateX(-10px)}.sv:nth-child(3){transform:rotate(-2deg) translateX(40px)}.sv:nth-child(4){transform:rotate(3deg)}
+.n{flex:none;width:44px;height:44px;border-radius:10px;background:linear-gradient(#f4582f,#d93a18);display:grid;place-items:center;font-weight:700;font-size:18px}
+.sv h3{font-size:17px;font-weight:600;line-height:1.25}.sv em{display:block;font-style:normal;font-size:12.5px;color:var(--acc);margin:2px 0 4px}.sv p{font-size:13.5px;line-height:1.45;color:#c9c4bd}
+/* toolkit */
+#skills{min-height:auto;background:linear-gradient(#050507,#0b0b10)}
+.tk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:0 auto;position:relative;z-index:2}
+.tk div{background:var(--g);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.tk h3{font-size:16px;font-weight:600;margin-bottom:10px}
+.tk span{display:inline-block;margin:0 6px 8px 0;padding:4px 12px;border-radius:99px;background:#ec4a2722;border:1px solid #ec4a2755;font-size:13px;color:#ffd9cf}
+/* work */
+#work{min-height:auto;background:radial-gradient(50% 40% at 100% 0,#14573266,transparent 70%),radial-gradient(40% 40% at 0 100%,#14573244,transparent 70%),linear-gradient(#3fbf7a14 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,#3fbf7a14 1px,transparent 1px) 0 0/72px 72px,#060907}
+.wk{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:0 auto}
+.wc{background:#f6f3ee;color:#1b1b20;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 40px #0008}
+.th{height:150px;background:#0c0c10;display:grid;place-items:center;position:relative;overflow:hidden}
+.th b{font-weight:800;letter-spacing:.14em;font-size:20px;color:#fff;position:relative}
+.th svg{position:absolute;inset:0;width:100%;height:100%}
+.wb{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.wb h3{color:var(--acc);font-size:19px;font-weight:700}.wb p{font-size:14px;line-height:1.5;color:#55545b}
+.wb a{margin-top:auto;padding-top:8px;font-size:14px;font-weight:500;color:#1b1b20}
+.more{display:block;width:max-content;margin:34px auto 0;position:relative;z-index:2;color:#d9d4cd;padding:10px 4px;font-size:15px}
+/* contact */
+#contact{background:radial-gradient(60% 60% at 90% 100%,#1c2a8a44,transparent 70%),linear-gradient(#050507,#07081a)}
+#contact .ph{background-image:var(--black);left:-2vw;bottom:0;width:min(44vw,560px);height:70%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+#contact h2{position:relative;z-index:3;font-weight:800;color:var(--acc);font-size:clamp(52px,8vw,112px);line-height:.95;letter-spacing:-.01em}
+.ct{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;min-height:calc(100svh - 160px)}
+form{position:relative;z-index:4;width:min(520px,100%);margin-left:auto;background:linear-gradient(#ffffff10,#ffffff08);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);backdrop-filter:blur(12px)}
+label{display:block;font-size:18px;margin-bottom:8px}
+.f{display:block;width:100%;font:inherit;font-size:16px;color:var(--ink);padding:13px 14px;margin-bottom:20px;border-radius:10px;border:1px solid transparent;background:linear-gradient(#1a1a22,#1a1a22) padding-box,linear-gradient(#ffffff1c,#ffffff1c) border-box;outline:0}
+.f:focus{background:linear-gradient(#1a1a22,#1a1a22) padding-box,linear-gradient(90deg,#3ddc84,var(--acc)) border-box}
+textarea.f{min-height:140px;resize:vertical}
+form button{font:500 16px Outfit,system-ui,sans-serif;color:#fff;background:linear-gradient(#f1552f,#cf3a1b);border:0;border-radius:8px;padding:12px 24px;min-height:44px;cursor:pointer}
+.alt{margin-top:18px;font-size:14px;color:var(--mute)}.alt a{margin-right:16px;white-space:nowrap;display:inline-block}
+/* video */
+#meet{min-height:auto;background:radial-gradient(50% 60% at 50% 55%,#7a1a0c66,transparent 70%),linear-gradient(#07081a,#050507)}
+.vf{position:relative;z-index:2;max-width:960px;margin:0 auto;border-radius:18px;padding:8px;background:linear-gradient(#ffffff1c,#ffffff0a);border:1px solid var(--line);box-shadow:0 24px 70px #000a,0 0 80px #ec4a2726}
+.vf video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
+.fv{border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 14px 40px #000a,0 0 60px #ec4a2722}.fv video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+/* footer */
+footer{background:#040406;padding:clamp(36px,6vw,64px) clamp(20px,5vw,64px) 28px;display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:clamp(24px,5vw,56px);align-items:center}
+footer h4{margin:0;font-size:26px;font-weight:600}footer h4 span{color:var(--acc)}
+footer p{color:var(--mute);font-size:14px;margin:6px 0 18px;max-width:30ch}
+.ic{display:flex;gap:10px}.ic a{width:44px;height:44px;border:1.5px solid var(--acc);border-radius:10px;display:grid;place-items:center;color:var(--acc)}
+.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bn{position:relative;height:clamp(150px,19vw,230px);border-radius:12px;overflow:hidden;background:linear-gradient(#5a6b8c 0%,#c98a63 55%,#f1b26a 78%,#e98a3a 100%)}
+.bn::before{content:"";position:absolute;left:6%;bottom:-8%;width:30%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#fff 0 18%,#ffe3a8 30%,transparent 68%)}
+.bn svg{position:absolute;left:0;bottom:0;width:100%;height:46%}
+.bn .ph{background-image:var(--white);right:9%;top:8%;bottom:0;width:36%;background-position:top center;background-size:100% auto}
+.cp{grid-column:1/-1;border-top:1px solid #ffffff14;padding-top:18px;font-size:13px;color:#9d988f}
+/* tablet */
+@media(max-width:1000px){
+ .tk,.wk{grid-template-columns:1fr 1fr}.wk .wc:last-child{grid-column:1/-1}
+ .cards{width:min(52vw,540px)}
+ #experience .ph{width:46vw}
+}
+/* mobile */
+@media(max-width:760px){
+ body{font-size:16px}
+ section{min-height:auto;padding-top:96px}
+ .burger{display:grid;margin-left:auto}
+ nav ul{position:absolute;top:100%;left:12px;right:12px;margin:0;flex-direction:column;align-items:stretch;gap:0;background:#0d0d12f2;border:1px solid var(--line);border-radius:14px;padding:8px;display:none;backdrop-filter:blur(12px)}
+ nav.o ul{display:flex}
+ nav ul a{padding:13px 14px;display:block;font-size:16px}
+ .cta{text-align:center;margin-top:4px}
+ #home{min-height:100svh;align-items:flex-end}
+ #home .ph{left:50%;transform:translateX(-50%);width:128vw;height:74svh;bottom:12svh}
+ .hero-ui{flex-direction:column;align-items:flex-start;gap:18px}
+ .hr{order:2;text-align:left;border:0;padding:0;align-items:flex-start;gap:12px}
+ .hr p{font-size:17px}
+ #about{min-height:auto}
+ #about .ph{width:78vw;right:-30vw;height:56%;opacity:.8}
+ .wave{margin:36px -20px 0;height:330px}
+ .tag{width:44px;height:80px;font-size:15px;left:-22px}.cap{top:100px;width:88px;left:-44px;font-size:11.5px}
+ #experience .ph{width:96vw;height:60%;left:-12vw;opacity:.28}
+ .cards{width:100%;margin:12px 0 0;gap:14px}
+ .sv:nth-child(n){transform:none}
+ .tk,.wk{grid-template-columns:1fr}.wk .wc:last-child{grid-column:auto}
+ .ct{flex-direction:column;min-height:0}
+ #contact .ph{width:86vw;left:-18vw;height:46%;opacity:.35}
+ form{margin:22px 0 0}
+ footer{grid-template-columns:1fr}
+ .bn .ph{width:50%;right:4%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* fixes: reveal, blob, marquee, work panel */
+.js .rv{opacity:0;filter:blur(14px);transform:translateY(26px);transition:opacity .8s ease,filter .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;filter:none;transform:none}
+.blob{position:absolute;z-index:1;right:-6vw;top:4%;width:64vw;max-width:900px;height:94%;pointer-events:none}
+.wkp{position:relative;z-index:2;max-width:1160px;margin:0 auto;padding:clamp(16px,2.4vw,28px);background:#ffffff0d;border:1px solid #ffffff26;border-radius:22px;backdrop-filter:blur(10px)}
+.mq{overflow:hidden;background:#040406;padding:28px 0;border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14}
+.mt{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mt span{white-space:nowrap;padding-right:72px;font-weight:600;letter-spacing:.24em;font-size:clamp(16px,2vw,22px);color:#e9e5df}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(min-width:761px) and (orientation:landscape){#home .ph{height:128svh;bottom:-30svh;width:min(70vw,980px)}}
+@media(min-width:761px) and (orientation:portrait){#home .ph{height:78svh;width:min(88vw,820px);transform:translateX(-46%)}}
+@media(max-width:1000px){section{min-height:auto}#home{min-height:100svh}.wave{margin-top:48px}.cards{margin-top:24px;margin-bottom:0}#experience{padding-bottom:64px}}
+@media(max-width:760px){.blob{width:130vw;right:-40vw;opacity:.7}}
+@media(max-width:760px){.hang .cap{transform-origin:44px -100px}}
+@media(prefers-reduced-motion:reduce){.mt{animation:none}.js .rv{opacity:1;filter:none;transform:none}}
+
+/* improvements */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:#fff;color:#111;padding:10px 16px;border-radius:8px;font-weight:600;transition:top .2s}.skip:focus{top:12px}
+#menu a.on:not(.cta){color:#fff}
+.cvb{display:inline-block;border:1px solid var(--acc);color:#fff;border-radius:99px;padding:8px 20px;font-size:15px;font-weight:500;background:#ec4a2722}
+.cvb:hover,.cvb:focus-visible{background:var(--acc)}
+.st{min-height:1.4em;margin-top:12px;font-size:14px;color:var(--mute)}
+.cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:1100px;margin:0 auto;position:relative;z-index:2}
+.cert div{background:var(--g);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.cert b{display:block;font-weight:600;margin-bottom:6px}.cert span{color:var(--mute);font-size:14px}
+#certs{min-height:auto;background:linear-gradient(#0b0b10,#050507);padding-top:64px;padding-bottom:64px}
+.wk{grid-template-columns:repeat(2,minmax(0,1fr))}.wk .wc:last-child{grid-column:auto}.wkp{max-width:900px}
+@media(max-width:760px){.wk{grid-template-columns:1fr}}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+</style>
+<script>document.documentElement.classList.add("js");if(!("IntersectionObserver" in window))document.documentElement.classList.remove("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav id="nav">
+ <a class="logo" href="#home">Muawwiz <span>Gani</span></a>
+ <button class="burger" id="bg" aria-label="Menu" aria-expanded="false"><i></i></button>
+ <ul id="menu"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Portfolio</a></li><li><a class="cta" href="#contact">Let’s Connect</a></li></ul>
+</nav>
+
+<main id="main">
+<section id="home">
+ <div class="ph" role="img" aria-label="Portrait of Muawwiz in a black suit"></div>
+ <div class="hero-ui">
+  <div><p class="welcome">Welcome to my</p><h1><span class="sr">Muawwiz Gani, embedded systems and automotive electronics engineer — </span>PORTFOLIO</h1></div>
+  <div class="hr"><span class="pill">Open to Work <i></i></span><p>Embedded Systems<br>Automotive Electronics<br>Electronics R&amp;D</p><a class="cvb" href="resume.pdf" download>Download CV</a></div>
+ </div>
+</section>
+
+<section id="about" class="grid">
+ <div class="ph" role="img" aria-label="Portrait of Muawwiz in a white shirt and blue tie"></div>
+ <div class="txt">
+  <h2>Hardware that reports on itself.</h2>
+  <p>I’m <b>Mohammed Muawwiz Gani G</b>, a final-year ECE student working across embedded systems, automotive electronics and web. From ESP32 monitoring nodes to production-line inspection, I build things that measure, send and explain what they see.</p>
+  <div class="loc"><svg width="26" height="32" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1C6.5 1 2.5 5 2.5 10.2 2.5 17 12 29 12 29s9.5-12 9.5-18.8C21.5 5 17.5 1 12 1z" fill="#2fb45a"/><circle cx="12" cy="10.5" r="3.6" fill="#fff"/></svg><span>Based in<b>Melvisharam, Tamil Nadu</b></span></div>
+ </div>
+ <div class="wave" id="wave">
+  <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path id="wp" d="M0 30 C120 36 180 48 300 46 S470 34 560 30 S760 14 1000 6"/></svg>
+  <div class="hang" data-f=".12" data-fm=".16" style="--t:-12deg"><div class="tag">2023</div><div class="cap">B.E. begins</div></div>
+  <div class="hang" data-f=".36" data-fm=".4" style="--t:10deg"><div class="tag">2025</div><div class="cap">Pemchip &amp; ForgeWatch</div></div>
+  <div class="hang" data-f=".62" data-fm=".64" style="--t:-8deg"><div class="tag">2026</div><div class="cap">ZF &amp; Cognifyz</div></div>
+  <div class="hang" data-f=".86" data-fm=".86" style="--t:9deg"><div class="tag">2027</div><div class="cap">Graduating</div></div>
+ </div>
+</section>
+
+<section id="experience">
+ <svg class="blob" viewBox="0 0 600 800" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c52a12"/><stop offset="1" stop-color="#4a0d07"/></linearGradient></defs><path fill="url(#bg1)" d="M600 0 L600 800 L300 800 C150 760 230 640 330 590 C470 520 250 470 160 360 C70 250 230 120 360 90 C450 70 500 30 520 0 Z"/></svg>
+ <div class="ph" role="img" aria-label="Portrait of Muawwiz holding a blazer"></div>
+ <h2 class="sec-t">Experience</h2>
+ <div class="cards">
+  <div class="sv"><span class="n">01</span><div><h3>Engineering Intern, ZF CVCS India</h3><em>Jun – Jul 2026 · Chengalpattu</em><p>Inspected air brake and electronic braking products, ran leak and function checks, and collected SPC data.</p></div></div>
+  <div class="sv"><span class="n">02</span><div><h3>Front End Intern, Cognifyz IT Solutions</h3><em>May – Jun 2026 · Remote</em><p>Built responsive interfaces in HTML5, CSS3 and JavaScript on real projects.</p></div></div>
+  <div class="sv"><span class="n">03</span><div><h3>Embedded Systems Intern, Pemchip Infotech</h3><em>Jun – Jul 2025 · Vellore</em><p>Configured ESP32 and Arduino Uno, interfaced gas, ultrasonic and DHT11 sensors, and soldered PCBs.</p></div></div>
+  <div class="sv"><span class="n">04</span><div><h3>Co-Founder, Zentrox Solution</h3><em>Jun 2025 – present · Melvisharam</em><p>Lead developer for a five-member team offering web, AI automation, IoT and branding.</p></div></div>
+ </div>
+</section>
+
+<section id="skills">
+ <h2 class="sec-t">Toolkit</h2>
+ <p class="sec-s">What I work with day to day.</p>
+ <div class="tk">
+  <div><h3>Education</h3><span>B.E. Electronics &amp; Communication</span><span>C. Abdul Hakeem College of Engineering &amp; Technology</span><span>2023 – 2027</span><span>Final year</span></div>
+  <div><h3>Embedded &amp; firmware</h3><span>Embedded C</span><span>ESP32</span><span>Arduino Uno</span><span>IoT</span><span>Sensor interfacing</span><span>Wokwi</span></div>
+  <div><h3>Protocols</h3><span>UART</span><span>I2C</span><span>SPI</span><span>MQTT</span><span>REST APIs</span></div>
+  <div><h3>Hardware &amp; debugging</h3><span>Soldering</span><span>PCB layout basics</span><span>Circuit debugging</span></div>
+  <div><h3>Automotive &amp; quality</h3><span>ECU concepts</span><span>Product inspection</span><span>SPC</span><span>Quality systems</span></div>
+  <div><h3>Tools</h3><span>Git</span><span>GitHub</span><span>Python basics</span><span>Supabase</span><span>AWS basics</span></div>
+  <div><h3>Also familiar with</h3><span>PLC &amp; SCADA</span><span>Predictive maintenance</span><span>HTML/CSS/JS</span></div>
+ </div>
+</section>
+
+<section id="work">
+ <h2 class="sec-t">Selected Work</h2>
+ <p class="sec-s">A collection of projects and ventures from my engineering journey.</p>
+ <div class="wkp"><div class="wk">
+  <article class="wc"><div class="th"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="#ec4a27" stroke-width="2" points="0,95 25,95 40,50 55,120 70,70 90,95 120,95 135,30 150,125 170,80 190,95 230,95 245,55 260,115 275,90 300,95"/></svg><b>FORGEWATCH</b></div><div class="wb"><h3>ForgeWatch</h3><p>ESP32 node sampling temperature, vibration, RPM, current and voltage. Streams over MQTT to a backend with anomaly detection, a health score, live waveforms and fault alerts.</p><a href="https://github.com/Muawwiz07">See on GitHub</a></div></article>
+  <article class="wc"><div class="th" style="background:linear-gradient(135deg,#1a1a22,#0c0c10)"><b>ZENTROX</b></div><div class="wb"><h3>Zentrox Solution</h3><p>Co-founded a five-member technology initiative. I built and run the company website and lead technical execution.</p><a href="https://zentroxsolution.online">Visit zentroxsolution.online</a></div></article>
+ </div></div>
+ <a class="more" href="https://github.com/Muawwiz07">Explore more on GitHub</a>
+</section>
+
+<section id="certs">
+ <h2 class="sec-t">Certifications</h2>
+ <p class="sec-s">Courses and programmes that back up the hands-on work.</p>
+ <div class="cert">
+  <div><b>Embedded System Design Using C</b><span>Maven Silicon</span></div>
+  <div><b>Automation in Manufacturing</b><span>NPTEL, IIT Guwahati</span></div>
+  <div><b>Siemens Mobility</b><span>Job simulation</span></div>
+  <div><b>AWS Developer Associate</b><span>Preparation · Infosys Springboard</span></div>
+ </div>
+</section>
+
+<div class="mq rv" aria-hidden="true"><div class="mt"><span>EMBEDDED C</span><span>ESP32</span><span>ARDUINO</span><span>MQTT</span><span>UART</span><span>I2C</span><span>SPI</span><span>PYTHON</span><span>SUPABASE</span><span>GITHUB</span><span>EMBEDDED C</span><span>ESP32</span><span>ARDUINO</span><span>MQTT</span><span>UART</span><span>I2C</span><span>SPI</span><span>PYTHON</span><span>SUPABASE</span><span>GITHUB</span></div></div>
+
+<section id="contact">
+ <div class="ph" role="img" aria-label="Portrait of Muawwiz in a black suit"></div>
+ <div class="ct">
+  <h2>Let’s<br>Connect</h2>
+  <form id="f" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="form-name" value="contact"><p hidden><label>Leave empty <input name="bot-field"></label></p>
+   <label for="n">Name</label><input class="f" id="n" name="name" required autocomplete="name" placeholder="Enter your name here">
+   <label for="e">Mail ID</label><input class="f" id="e" name="email" type="email" required autocomplete="email" placeholder="Enter your mail ID here">
+   <label for="m">Message</label><textarea class="f" id="m" name="message" required placeholder="Your message"></textarea>
+   <button type="submit">Send Message</button>
+   <p id="st" class="st" role="status" aria-live="polite"></p>
+   <p class="alt"><a href="mailto:muawwizghani.ai@gmail.com">muawwizghani.ai@gmail.com</a><a href="tel:+919500002379">+91 95000 02379</a></p>
+  </form>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div><h4>Muawwiz <span>Gani</span></h4><p>I turn ideas into hardware that reports back.</p>
+  <div class="ic">
+   <a href="https://muawwizghani.netlify.app" aria-label="Portfolio website"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></a>
+   <a href="https://www.linkedin.com/in/muawwiz-ghani-92452a2a5" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13c0-3 5-3 5 0v3"/></svg></a>
+   <a href="https://github.com/Muawwiz07" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5m12 4.5v-3.2a2.8 2.8 0 0 0-.8-2.2c2.700-.3 5.500-1.300 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.300 4.300 0 0 0-.1-3.200s-1-.3-3.400 1.300a11.600 11.600 0 0 0-6 0C6.500 2.800 5.500 3.100 5.500 3.100a4.300 4.300 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.800 5.700 5.500 6a2.800 2.800 0 0 0-.8 2.200V21"/></svg></a>
+  </div></div>
+ <div class="fv"><video controls playsinline preload="metadata" poster="assets/intro-poster.jpg" aria-label="Introduction video of Muawwiz"><source src="assets/intro.mp4" type="video/mp4">Your browser can’t play this video.</video></div>
+ <p class="cp">© 2026 Mohammed Muawwiz Gani G · Melvisharam, Tamil Nadu, India</p>
+</footer>
+
+<script>
+const nav=document.getElementById('nav'),bg=document.getElementById('bg');
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+bg.onclick=()=>{const o=nav.classList.toggle('o');bg.setAttribute('aria-expanded',o)};
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>{nav.classList.remove('o');bg.setAttribute('aria-expanded','false')});
+const wv=document.getElementById('wave'),wp=document.getElementById('wp'),hs=[...wv.querySelectorAll('.hang')];
+function place(){const w=wv.clientWidth,h=wv.clientHeight,L=wp.getTotalLength();
+ hs.forEach(el=>{let p;if(innerWidth<=760){const t=+el.dataset.fm*1000;let lo=0,hi=L;for(let i=0;i<26;i++){const m=(lo+hi)/2;wp.getPointAtLength(m).x<t?lo=m:hi=m}p=wp.getPointAtLength(lo)}else p=wp.getPointAtLength(L*el.dataset.f);el.style.left=(p.x/1000*w)+'px';el.style.top=(p.y/100*h-8)+'px'})}
+place();addEventListener('resize',place);addEventListener('load',place);
+document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();
+ const f=ev.target,st=document.getElementById('st'),btn=f.querySelector('button[type=submit]');
+ const n=f.n.value,e=f.e.value,m=f.m.value;
+ const fallback=()=>{st.textContent='Opening your email app to send the message…';location.href='mailto:muawwizghani.ai@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+' ('+e+')')};
+ btn.disabled=true;st.textContent='Sending…';
+ fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+  .then(r=>{if(!r.ok)throw 0;f.reset();st.textContent='Thanks! Your message was sent. I will reply soon.'})
+  .catch(fallback).finally(()=>{btn.disabled=false})});
+const links=[...document.querySelectorAll('#menu a[href^="#"]:not(.cta)')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+if('IntersectionObserver' in window){const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+x.target.id;l.classList.toggle('on',on);on?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')})}}),{rootMargin:'-45% 0px -50% 0px'});secs.concat([document.getElementById('contact')]).forEach(x=>x&&so.observe(x))}
+const rv=document.querySelectorAll('.txt,.wave,.sec-t,.sec-s,.cards,.tk,.wkp,.more,.ct>h2,form,.hero-ui,.mq');
+rv.forEach(e=>e.classList.add('rv'));
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.12});rv.forEach(e=>io.observe(e))}
+</script>
+</body>
+</html>
